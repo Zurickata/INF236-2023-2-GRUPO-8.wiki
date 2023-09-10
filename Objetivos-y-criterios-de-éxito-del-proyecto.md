@@ -1,0 +1,1 @@
+El objetivo del proyecto es computarizar las horas medicas de imagenología, tomando en cuenta las necesidades como usuario, tales como: Ingreso de horas, modificación de horas, historial de modificación, entre otros. Con el fin de lograrlo, se desarrollará un software el cuál permita satisfacer estas necesidades de forma sencilla y práctica. 
