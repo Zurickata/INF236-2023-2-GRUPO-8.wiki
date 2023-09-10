@@ -1,5 +1,7 @@
 Página de inicio a nuestra _WIKI_
 
+* [Identificación de los miembros del equipo](Identificación-de-los-miembros-del-equipo)
+
 * [Objetivos y criterios de éxito del proyecto](Objetivos-y-criterios-de-éxito-del-proyecto)
 
 * [Actores relevantes](Actores-relevantes)
