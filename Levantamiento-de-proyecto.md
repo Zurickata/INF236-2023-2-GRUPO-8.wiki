@@ -4,7 +4,7 @@ En esta imagen, se muestra que el servidor está corriendo correctamente, poster
 
 <img width="1552" alt="Captura de Pantalla 2023-10-15 a la(s) 17 31 08" src="https://github.com/Zurickata/INF236-2023-2-GRUPO-8/assets/83096192/6b4064f1-ae33-4787-915f-5e431cbea3e4">
 
-En esta imagen, podemos visualizar la dependencia del proyecto.
+En esta imagen, podemos visualizar las dependencias del proyecto.
 
 
 <img width="1437" alt="Captura de Pantalla 2023-10-15 a la(s) 18 17 59" src="https://github.com/Zurickata/INF236-2023-2-GRUPO-8/assets/83096192/20510034-cd00-4527-936d-e4e84de47e8b">
