@@ -11,3 +11,5 @@ Página de inicio a nuestra _WIKI_
 * [Modelo de dominio](Modelo-de-dominio)
 
 * [Levantamiento de proyecto](Levantamiento-de-proyecto)
+
+* [Diagrama de secuencai](Diagrama-de-secuencia)
