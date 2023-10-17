@@ -12,4 +12,4 @@ Página de inicio a nuestra _WIKI_
 
 * [Levantamiento de proyecto](Levantamiento-de-proyecto)
 
-* [Diagrama de secuencai](Diagrama-de-secuencia)
+* [Diagrama de secuencia](Diagrama-de-secuencia)
