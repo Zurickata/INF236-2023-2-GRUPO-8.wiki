@@ -1,0 +1,10 @@
+Aquí se mostrarán los tres Diagramas de Secuencia respectivos a las HU's registradas.
+
+* "Computarizar el ingreso de horas medicas"
+...
+
+* "Exclusividad de uso"
+![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-8/assets/92546966/564742d4-8138-4943-a2bb-63170de07530)
+
+* "Registro de modificaciones"
+...
