@@ -15,3 +15,5 @@ Página de inicio a nuestra _WIKI_
 * [Diagrama de secuencia](Diagrama-de-secuencia)
 
 * [Prototipo HU](Prototipo-HU)
+
+* [Resultado del proyecto](Resultado-del-proyecto)
